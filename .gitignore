@@ -1,0 +1,16 @@
+# 参考项目为本地 clone 的第三方仓库（含各自 .git），不纳入本仓库版本管理
+reference/
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 固件构建产物
+build/
+*.bin
+*.elf
+sdkconfig.old
